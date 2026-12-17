@@ -3,7 +3,7 @@
 
 package:
   name: r-librarian
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8814c8583174944bef5b7083f40d5f24ab9110a883e7f6cd256633de6eea6f2d
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
